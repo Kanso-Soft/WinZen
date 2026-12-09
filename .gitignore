@@ -1,0 +1,25 @@
+# Rust build artifacts
+/src-tauri/target/
+**/*.rs.bk
+
+# Node
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Graphify
+graphify-out/
+
+
+# Shared bundle junction
+bundle/
+
+# Local scratch & visual snapshots
+scratch/
+snapshots/

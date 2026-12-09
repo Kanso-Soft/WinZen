@@ -1,0 +1,12 @@
+{
+  "name": "winzen-rust",
+  "version": "1.0.2",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "WinZen — Advanced Windows Optimization Tool. Tauri app; the frontend (src/) is static HTML/CSS/JS with no build step, so there are no npm dependencies.",
+  "scripts": {
+    "graph:update": "graphify update . && graphify export obsidian"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

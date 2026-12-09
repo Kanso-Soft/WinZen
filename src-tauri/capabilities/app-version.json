@@ -1,0 +1,6 @@
+{
+  "identifier": "app-version",
+  "description": "Read the installed WinZen version.",
+  "windows": ["main"],
+  "permissions": ["core:app:allow-version"]
+}
